@@ -1,0 +1,22 @@
+<%@ page pageEncoding="UTF-8" import="model.bean.*,view.Html,java.util.*" %>
+<% User current=(User)request.getAttribute("currentUser"); String active=Objects.toString(request.getAttribute("action"),""); Object pageTitle=request.getAttribute("title"); %>
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%= Html.e(pageTitle) %> · Quản lý nhập học</title>
+<link rel="stylesheet" href="<%=request.getContextPath()%>/assets/style.css"><script src="<%=request.getContextPath()%>/assets/app.js" defer></script></head>
+<body><a class="skip" href="#main">Đến nội dung</a>
+<header><a class="brand" href="<%=Html.e(Html.url(request,"courses"))%>">Quản lý hồ sơ đăng ký nhập học</a>
+<% if(current!=null) { %><div class="account"><span><%=Html.e(current.getFullname())%> · <%=Html.e(current.getRoleName())%></span>
+<form method="post" action="<%=Html.e(Html.url(request,"logout"))%>"><%=Html.csrf(request)%><button type="submit">Đăng xuất</button></form></div><% } %></header>
+<% if(current==null) { %><div class="public-links"><a href="<%=Html.e(Html.url(request,"courses"))%>">Khóa học</a><a href="<%=Html.e(Html.url(request,"login"))%>">Đăng nhập</a><a href="<%=Html.e(Html.url(request,"register"))%>">Đăng ký tài khoản</a></div><% } %>
+<div class="layout <%=current==null?"public":""%>">
+<% if(current!=null) { %><nav aria-label="Chức năng">
+<a href="<%=Html.e(Html.url(request,"courses"))%>" <%= "courses".equals(active)||"apply".equals(active)?"aria-current=\"page\"":""%>>Khóa học</a>
+<% if(!current.isStaff()) { %><a href="<%=Html.e(Html.url(request,"mine"))%>" <%=Set.of("mine","detail","edit").contains(active)?"aria-current=\"page\"":""%>>Hồ sơ của tôi</a><% } else { %>
+<a href="<%=Html.e(Html.url(request,"manage"))%>" <%=Set.of("manage","detail").contains(active)?"aria-current=\"page\"":""%>>Quản lý hồ sơ</a>
+<% if(current.isAdmin()) { %><p class="group">QUẢN TRỊ</p><a href="<%=Html.e(Html.url(request,"requests"))%>" <%= "requests".equals(active)?"aria-current=\"page\"":""%>>Xét duyệt đề nghị</a>
+<a href="<%=Html.e(Html.url(request,"coursesAdmin"))%>" <%=Set.of("coursesAdmin","courseForm").contains(active)?"aria-current=\"page\"":""%>>Quản lý khóa học</a>
+<a href="<%=Html.e(Html.url(request,"users"))%>" <%=Set.of("users","staffForm","staffSave").contains(active)?"aria-current=\"page\"":""%>>Quản lý tài khoản</a><% } } %></nav><% } %>
+<main id="main">
+<% if(request.getAttribute("message")!=null) { %><div class="notice" role="status"><%=Html.e(request.getAttribute("message"))%></div><% } %>
+<% if(request.getAttribute("error")!=null) { %><div class="notice error" role="alert"><%=Html.e(request.getAttribute("error"))%></div><% } %>

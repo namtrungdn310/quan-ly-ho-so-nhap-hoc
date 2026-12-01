@@ -1,0 +1,21 @@
+/build/
+*.class
+*.war
+*.zip
+*.log
+
+# Eclipse workspace and runtime data (keep .project, .classpath and .settings).
+/.metadata/
+/Servers/
+/uploads/
+/QuanLyNhapHoc-data/
+
+# Per-machine database credentials; src/db.properties remains the demo default.
+/src/db.local.properties
+/.env
+/.env.*
+!/.env.example
+
+# Operating-system files.
+Thumbs.db
+.DS_Store

@@ -1,0 +1,1018 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Saigon",
+  "commit": null,
+  "version_note": "Images were captured before the first Git commit. runtime_source_sha256 hashes the sorted paths and SHA-256 of runtime source files, SQL and Eclipse metadata; text uses LF line endings. It excludes docs, build and per-machine local configuration.",
+  "runtime_source_sha256": "3275fd08df15dfb61782ca171308e5f7aba96024d82f213107f19388a1d67199",
+  "runtime_files": [
+    {
+      "path": ".classpath",
+      "sha256": "1dea7753adf09fc5d939ba763fcb4d1fb7609459dc4d72cbeaa0c3bf7dbf9dc0"
+    },
+    {
+      "path": ".project",
+      "sha256": "322331f9c8cb1cf8e8b61e9049e5618ec3d850fab65eaccf4bbe67695b7461e2"
+    },
+    {
+      "path": ".settings/org.eclipse.core.resources.prefs",
+      "sha256": "4238e4eafab8309d5f1ee3c167db1e6bf254d5587daa652f1495da7c3942b4c4"
+    },
+    {
+      "path": ".settings/org.eclipse.jdt.core.prefs",
+      "sha256": "01274a111ad2dd83555e0dd881cbb7f7dbb05339cae9fa3c80402e7f4b258e9a"
+    },
+    {
+      "path": ".settings/org.eclipse.wst.common.component",
+      "sha256": "25149f8dd8945765228e13bf36e0fe9819a678f58ed6a1ff6a782375dc5ddbe4"
+    },
+    {
+      "path": ".settings/org.eclipse.wst.common.project.facet.core.xml",
+      "sha256": "4994608205c2a80f7d44ebd11cddfae9408093c0f373de5298cc97595c653c39"
+    },
+    {
+      "path": "WebContent/WEB-INF/lib/mysql-connector-j-8.4.0.jar",
+      "sha256": "d77962877d010777cff997015da90ee689f0f4bb76848340e1488f2b83332af5"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/admissions.jsp",
+      "sha256": "5a2ea765fdd214332e7297a59e31b40f177d6382e0fdd4f242def3ad0fcac7ce"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/application-form.jsp",
+      "sha256": "ec4813ed743843d7798982cf948843e3024edea613ac1619f471f6d0187b2049"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/auth.jsp",
+      "sha256": "a2bf294f8523a390bf12ce7603dfb39d89c86cb1ce826f294d6449891f3fa9b8"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/course-form.jsp",
+      "sha256": "9e349a3fb37716befe0940e0e02b2e645c6a4889dfdfa5429f3a312c7e5495e0"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/courses.jsp",
+      "sha256": "6577b82a27fa2dec837777a5f0b2d0a129443bfb709a229219430eb479487d45"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/detail.jsp",
+      "sha256": "7755f3b072ed88eadf0adf9003fd1a8e4df16eab95ff41e4f534e8be3fd53fd4"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/error.jsp",
+      "sha256": "89ab89faec60548e5012a5b52fcbd9edc9cdfeddbd103d775f2166b9fc160d7c"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/footer.jspf",
+      "sha256": "df8d36156325a724ef135e2301fbd15b01d8df09accf47244f8706a9948a971d"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/header.jspf",
+      "sha256": "2a41884087193c1e2241f8fe1b7fddc051c37af8cb0a018ec500624e9669d857"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/not-found.jsp",
+      "sha256": "c41914709647f3d2d2e0dca1ca8dcc2d120d7f60d86c241b601d202518998e21"
+    },
+    {
+      "path": "WebContent/WEB-INF/views/users.jsp",
+      "sha256": "b117e51da8c8d946ab11ec254026d046c47c60c1794ac4a4a6a0d05c13be94d2"
+    },
+    {
+      "path": "WebContent/WEB-INF/web.xml",
+      "sha256": "a4794110ad5546cfc5fd39a531769ef962e92bb5f16dafa592a4af9c1cafeef4"
+    },
+    {
+      "path": "WebContent/assets/app.js",
+      "sha256": "0f83cb6884527262026382623872b849d79ff4247ce7a2767fc4944272fcc508"
+    },
+    {
+      "path": "WebContent/assets/style.css",
+      "sha256": "e0c48e55856071a9902e4ae528a018fabeb5e5942c1d9ae31305122508574de4"
+    },
+    {
+      "path": "database.sql",
+      "sha256": "fe4ef20d1ca03fba093be546ed35322419dc736205fe288eca510eb1c69f10e5"
+    },
+    {
+      "path": "src/controller/AppServlet.java",
+      "sha256": "2cccea5e7aa1437689609a44ee61921e2f0ab08518206c1c248c142c17d89832"
+    },
+    {
+      "path": "src/controller/Attachments.java",
+      "sha256": "03c704be00ae852651462140822eccbddd8fe8770c5f901a9829e2dc937e4236"
+    },
+    {
+      "path": "src/db.properties",
+      "sha256": "f6eba09bd8ffe26ac1d868ad17e3549c5cc27402c90fd37f0758d727660a3b0a"
+    },
+    {
+      "path": "src/model/bean/Admission.java",
+      "sha256": "3739f251a44e94d73cfdf3ebb2ef867df46760cf25fb8e9eb021d76d0c37fb4f"
+    },
+    {
+      "path": "src/model/bean/Course.java",
+      "sha256": "d286fe83d232f16ac302e9085b49e6e21910be26f943ae0233be1398188151ba"
+    },
+    {
+      "path": "src/model/bean/History.java",
+      "sha256": "e1edb7da75b133b511250e8969fd19139e69dc185557613d940703b51a9bfbbe"
+    },
+    {
+      "path": "src/model/bean/Proposal.java",
+      "sha256": "80797d73886dc3f17921387ebd3d3360030f6c417330432f45cc685daf883090"
+    },
+    {
+      "path": "src/model/bean/User.java",
+      "sha256": "6e1d680deff3815947d8933e0cad37956f7b54304b4cedcaaa528b6690844703"
+    },
+    {
+      "path": "src/model/bo/AdmissionBO.java",
+      "sha256": "69262f3fe6506cade989c90a8d04c63cb205cf5977abc267823d2c28fd85c2fc"
+    },
+    {
+      "path": "src/model/bo/CourseBO.java",
+      "sha256": "4d96ac8846a37a6a28407f261cdf06623297931536a97ae34b85c424d13b75e4"
+    },
+    {
+      "path": "src/model/bo/UserBO.java",
+      "sha256": "49a477be9fa366eb9fc520a06890fe91a7a76c531e8ddc727c7eb91f5e488ff1"
+    },
+    {
+      "path": "src/model/bo/Validation.java",
+      "sha256": "0fdd85ed3d45b1c7a3c3a1c64723b6b307258002fe804633f7ac1e60df6c8aa7"
+    },
+    {
+      "path": "src/model/dao/AdmissionDAO.java",
+      "sha256": "822d4484dd8f173942b5139eb16a029cf87fff081b6f8420a2c81cf6a165b76e"
+    },
+    {
+      "path": "src/model/dao/CourseDAO.java",
+      "sha256": "784c2a7581901c66a1857b3e399eebe85f5073ba996f6e6b3e7b4190df0a53ec"
+    },
+    {
+      "path": "src/model/dao/Database.java",
+      "sha256": "08901732fde47013a17e2916fbd3cde31053e560751bfd897a3ba404203f7905"
+    },
+    {
+      "path": "src/model/dao/PasswordUtil.java",
+      "sha256": "32c7e6ce2b0d0be83cb457bd33d3385d44c322f1d8c8d6091f74b58c1cbf206e"
+    },
+    {
+      "path": "src/model/dao/UserDAO.java",
+      "sha256": "4bc0c95013c5750018ab6b3b61c82617f1c72f8100c330357e459c956f07a822"
+    },
+    {
+      "path": "src/view/Html.java",
+      "sha256": "ffd03c72be16eb7694aecb0ba63dd20b34d3df1201c296c874ac1bc0655ccd62"
+    }
+  ],
+  "environment": {
+    "java": "21.0.9",
+    "tomcat": "9.0.124",
+    "database": "MariaDB 10.11.16",
+    "jdbc": "MySQL Connector/J 8.4.0",
+    "browser": "Chrome headless (Playwright)"
+  },
+  "database_isolation": {
+    "test_database": "ql_nhaphoc_docs_20261201",
+    "main_database": "ql_nhaphoc",
+    "main_database_mutated_by_tests": false,
+    "seed": {
+      "users": 5,
+      "courses": 17,
+      "applications": 3,
+      "special_requests": 0,
+      "application_history": 3
+    },
+    "test_database_removed_after_run": true,
+    "main_row_counts_before_and_after": {
+      "users": 5,
+      "courses": 17,
+      "applications": 3,
+      "special_requests": 0,
+      "application_history": 3
+    }
+  },
+  "scope": "Functional checks and captured UI states on local demo data. No load test or comprehensive security audit.",
+  "checks": {
+    "core": [
+      "UTF-8 public header",
+      "invalid login feedback",
+      "register qa_a",
+      "register qa_b",
+      "login admin",
+      "login nhanvien",
+      "login qa_a",
+      "login qa_b",
+      "JSP render mine",
+      "JSP render apply",
+      "JSP render manage",
+      "JSP render manage",
+      "JSP render requests",
+      "JSP render users",
+      "JSP render staffForm",
+      "JSP render coursesAdmin",
+      "JSP render courseForm",
+      "registration cannot grant admin",
+      "CSRF required",
+      "submit optional PDF",
+      "detail 5",
+      "escape applicant text",
+      "other applicant cannot read application",
+      "other applicant cannot download file",
+      "owner download file",
+      "prevent duplicate active application",
+      "detail 5",
+      "staff requests information",
+      "detail 5",
+      "applicant resubmits",
+      "resubmit preserves attachment",
+      "detail 5",
+      "detail 5",
+      "normal moves to confirmation",
+      "stale mutation rejected",
+      "detail 5",
+      "normal approval after confirmation",
+      "final state cannot be overwritten",
+      "partial schedule submission",
+      "detail 6",
+      "partial schedule requires admin proposal",
+      "detail 6",
+      "staff escalates special request",
+      "detail 6",
+      "cannot bypass pending admin decision",
+      "detail 6",
+      "staff cannot set approved fee",
+      "detail 6",
+      "fee cannot exceed original",
+      "detail 6",
+      "admin approves special fee and days",
+      "detail 6",
+      "admin decision still awaits employee confirmation",
+      "detail 6",
+      "staff confirms approved special arrangement",
+      "detail 7",
+      "second special request",
+      "detail 7",
+      "admin rejects proposal only",
+      "detail 7",
+      "rejection restores originals without cancelling application",
+      "detail 7",
+      "employee cancels after learner declines",
+      "can reapply after cancellation",
+      "detail 8",
+      "owner can cancel unprocessed application",
+      "reject days outside course schedule",
+      "reject future birthday",
+      "validate attachment content",
+      "reject attachment over 5 MB",
+      "working adult does not need school or class",
+      "detail 9",
+      "admin cannot act as applicant owner",
+      "cannot disable current admin",
+      "JSP views cannot be opened directly",
+      "browser login and staff interface",
+      "mobile layout contains horizontal scrolling"
+    ],
+    "extra": [
+      "invalid form preserves entered values",
+      "staff cannot manage courses",
+      "admin creates course",
+      "admin updates course",
+      "old price form cannot silently accept changed course",
+      "submit with updated course",
+      "admin closes and revises course",
+      "existing application keeps original price days and opening date",
+      "closed course refuses new application",
+      "learner can accept original terms after rejected proposal",
+      "rejected proposal can lead to approved application",
+      "changed learner preference returns to admin",
+      "all proposal rounds retained",
+      "latest rejection applies original terms",
+      "replace optional attachment on supplement",
+      "replacement file downloaded with proper type",
+      "old attachment removed after successful replacement",
+      "admin creates staff account",
+      "admin disables account",
+      "existing session blocked immediately after account disabled",
+      "disabled account cannot sign in",
+      "public registration cannot inject staff/admin role",
+      "seed course names retain Vietnamese text",
+      "seed names retain Vietnamese text"
+    ],
+    "targeted": [
+      "T04 duplicate username rejected",
+      "T04 password confirmation rejected",
+      "T04 invalid registration leaves no user",
+      "T09 school required for pupil",
+      "T09 class required for student",
+      "T09 invalid phone rejected",
+      "T18 invalid numeric fee rejected",
+      "T18 approved days must belong to original schedule",
+      "T26 genuine JPEG accepted",
+      "T26 JPEG download owner",
+      "T26 JPEG download staff",
+      "T26 JPEG download admin",
+      "T35 cancelled final state cannot be changed"
+    ],
+    "capture": [
+      "T01: filter open courses",
+      "T02: invalid login",
+      "T03: registration success",
+      "T07: seed plus new application #4",
+      "T12: request supplement",
+      "T13: normal application approved",
+      "T15: escalate special proposal",
+      "T17: approval does not admit learner yet",
+      "T19: employee confirms special terms",
+      "T20: rejection leaves application active",
+      "T21: employee cancels after rejection and disagreement",
+      "T25: other owner cannot read application",
+      "T24: empty search",
+      "T08: hide school fields for worker",
+      "T37: no page-wide mobile overflow",
+      "T32: disabled existing session blocked"
+    ],
+    "browser": [
+      "preserve selected course through login",
+      "adult fields visibility",
+      "mobile application form",
+      "partial schedule guidance",
+      "empty filter result"
+    ],
+    "setup": [
+      "Java compilation",
+      "fresh SQL import",
+      "local database configuration override",
+      "default database configuration without local override"
+    ]
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "result": "PASS",
+      "evidence": [
+        "capture:T01: filter open courses"
+      ],
+      "screenshots": [
+        "01-khoa-hoc.png"
+      ]
+    },
+    {
+      "id": "T02",
+      "result": "PASS",
+      "evidence": [
+        "core:invalid login feedback",
+        "capture:T02: invalid login"
+      ],
+      "screenshots": [
+        "02-login-sai.png"
+      ]
+    },
+    {
+      "id": "T03",
+      "result": "PASS",
+      "evidence": [
+        "core:register qa_a",
+        "core:registration cannot grant admin",
+        "extra:public registration cannot inject staff/admin role"
+      ],
+      "screenshots": [
+        "03-dang-ky.png"
+      ]
+    },
+    {
+      "id": "T04",
+      "result": "PASS",
+      "evidence": [
+        "targeted:T04 duplicate username rejected",
+        "targeted:T04 password confirmation rejected",
+        "targeted:T04 invalid registration leaves no user"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T05",
+      "result": "PASS",
+      "evidence": [
+        "core:login admin",
+        "core:login nhanvien",
+        "core:login qa_a",
+        "core:JSP render manage",
+        "core:JSP render mine"
+      ],
+      "screenshots": [
+        "06-danh-sach-nhan-vien.png"
+      ]
+    },
+    {
+      "id": "T06",
+      "result": "PASS",
+      "evidence": [
+        "browser:preserve selected course through login"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T07",
+      "result": "PASS",
+      "evidence": [
+        "capture:T07: seed plus new application #4"
+      ],
+      "screenshots": [
+        "04-form-ho-so.png",
+        "05-ho-so-moi.png"
+      ]
+    },
+    {
+      "id": "T08",
+      "result": "PASS",
+      "evidence": [
+        "core:working adult does not need school or class",
+        "capture:T08: hide school fields for worker"
+      ],
+      "screenshots": [
+        "20-form-mobile.png"
+      ]
+    },
+    {
+      "id": "T09",
+      "result": "PASS",
+      "evidence": [
+        "core:reject future birthday",
+        "extra:invalid form preserves entered values",
+        "targeted:T09 school required for pupil",
+        "targeted:T09 class required for student",
+        "targeted:T09 invalid phone rejected"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T10",
+      "result": "PASS",
+      "evidence": [
+        "core:prevent duplicate active application"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T11",
+      "result": "PASS",
+      "evidence": [
+        "core:owner can cancel unprocessed application",
+        "core:can reapply after cancellation"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T12",
+      "result": "PASS",
+      "evidence": [
+        "core:staff requests information",
+        "core:applicant resubmits",
+        "capture:T12: request supplement"
+      ],
+      "screenshots": [
+        "07-can-bo-sung.png",
+        "08-form-bo-sung.png"
+      ]
+    },
+    {
+      "id": "T13",
+      "result": "PASS",
+      "evidence": [
+        "core:normal moves to confirmation",
+        "core:normal approval after confirmation"
+      ],
+      "screenshots": [
+        "09-duyet-ho-so-thuong.png"
+      ]
+    },
+    {
+      "id": "T14",
+      "result": "PASS",
+      "evidence": [
+        "core:partial schedule requires admin proposal",
+        "browser:partial schedule guidance"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T15",
+      "result": "PASS",
+      "evidence": [
+        "core:staff escalates special request",
+        "capture:T15: escalate special proposal"
+      ],
+      "screenshots": [
+        "10-chuyen-de-nghi.png"
+      ]
+    },
+    {
+      "id": "T16",
+      "result": "PASS",
+      "evidence": [
+        "core:staff cannot set approved fee",
+        "core:cannot bypass pending admin decision"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T17",
+      "result": "PASS",
+      "evidence": [
+        "core:admin approves special fee and days",
+        "core:admin decision still awaits employee confirmation"
+      ],
+      "screenshots": [
+        "11-form-admin-duyet.png",
+        "12-chap-thuan-cho-xac-nhan.png"
+      ]
+    },
+    {
+      "id": "T18",
+      "result": "PASS",
+      "evidence": [
+        "core:fee cannot exceed original",
+        "targeted:T18 invalid numeric fee rejected",
+        "targeted:T18 approved days must belong to original schedule"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T19",
+      "result": "PASS",
+      "evidence": [
+        "core:staff confirms approved special arrangement",
+        "capture:T19: employee confirms special terms"
+      ],
+      "screenshots": [
+        "13-duyet-ho-so-dac-biet.png"
+      ]
+    },
+    {
+      "id": "T20",
+      "result": "PASS",
+      "evidence": [
+        "core:admin rejects proposal only",
+        "core:rejection restores originals without cancelling application"
+      ],
+      "screenshots": [
+        "14-tu-choi-de-nghi.png"
+      ]
+    },
+    {
+      "id": "T21",
+      "result": "PASS",
+      "evidence": [
+        "core:employee cancels after learner declines",
+        "capture:T21: employee cancels after rejection and disagreement"
+      ],
+      "screenshots": [
+        "15-huy-ho-so.png"
+      ]
+    },
+    {
+      "id": "T22",
+      "result": "PASS",
+      "evidence": [
+        "extra:learner can accept original terms after rejected proposal",
+        "extra:rejected proposal can lead to approved application"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T23",
+      "result": "PASS",
+      "evidence": [
+        "extra:changed learner preference returns to admin",
+        "extra:all proposal rounds retained",
+        "extra:latest rejection applies original terms"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T24",
+      "result": "PASS",
+      "evidence": [
+        "capture:T24: empty search",
+        "browser:empty filter result"
+      ],
+      "screenshots": [
+        "06-danh-sach-nhan-vien.png",
+        "19-tim-kiem-rong.png"
+      ]
+    },
+    {
+      "id": "T25",
+      "result": "PASS",
+      "evidence": [
+        "core:other applicant cannot read application",
+        "core:other applicant cannot download file",
+        "capture:T25: other owner cannot read application"
+      ],
+      "screenshots": [
+        "18-chan-xem-ho-so-khac.png"
+      ]
+    },
+    {
+      "id": "T26",
+      "result": "PASS",
+      "evidence": [
+        "core:submit optional PDF",
+        "core:owner download file",
+        "extra:replacement file downloaded with proper type",
+        "targeted:T26 genuine JPEG accepted",
+        "targeted:T26 JPEG download owner",
+        "targeted:T26 JPEG download staff",
+        "targeted:T26 JPEG download admin"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T27",
+      "result": "PASS",
+      "evidence": [
+        "core:validate attachment content",
+        "core:reject attachment over 5 MB"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T28",
+      "result": "PASS",
+      "evidence": [
+        "core:resubmit preserves attachment",
+        "extra:replace optional attachment on supplement",
+        "extra:old attachment removed after successful replacement"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T29",
+      "result": "PASS",
+      "evidence": [
+        "extra:staff cannot manage courses",
+        "extra:admin creates course",
+        "extra:admin updates course",
+        "extra:admin closes and revises course",
+        "extra:closed course refuses new application"
+      ],
+      "screenshots": [
+        "16-quan-ly-khoa-hoc.png"
+      ]
+    },
+    {
+      "id": "T30",
+      "result": "PASS",
+      "evidence": [
+        "extra:old price form cannot silently accept changed course"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T31",
+      "result": "PASS",
+      "evidence": [
+        "extra:existing application keeps original price days and opening date"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T32",
+      "result": "PASS",
+      "evidence": [
+        "extra:admin creates staff account",
+        "extra:admin disables account",
+        "extra:existing session blocked immediately after account disabled",
+        "extra:disabled account cannot sign in",
+        "capture:T32: disabled existing session blocked"
+      ],
+      "screenshots": [
+        "17-quan-ly-tai-khoan.png",
+        "21-tao-nhan-vien.png",
+        "22-khoa-phien-cu.png"
+      ]
+    },
+    {
+      "id": "T33",
+      "result": "PASS",
+      "evidence": [
+        "core:cannot disable current admin"
+      ],
+      "screenshots": [
+        "17-quan-ly-tai-khoan.png"
+      ]
+    },
+    {
+      "id": "T34",
+      "result": "PASS",
+      "evidence": [
+        "core:stale mutation rejected"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T35",
+      "result": "PASS",
+      "evidence": [
+        "core:final state cannot be overwritten",
+        "targeted:T35 cancelled final state cannot be changed"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T36",
+      "result": "PASS",
+      "evidence": [
+        "core:CSRF required",
+        "core:JSP views cannot be opened directly",
+        "core:escape applicant text"
+      ],
+      "screenshots": []
+    },
+    {
+      "id": "T37",
+      "result": "PASS",
+      "evidence": [
+        "core:mobile layout contains horizontal scrolling",
+        "capture:T37: no page-wide mobile overflow",
+        "browser:mobile application form"
+      ],
+      "screenshots": [
+        "20-form-mobile.png"
+      ]
+    },
+    {
+      "id": "T38",
+      "result": "PASS",
+      "evidence": [
+        "setup:Java compilation",
+        "setup:fresh SQL import",
+        "setup:local database configuration override",
+        "setup:default database configuration without local override"
+      ],
+      "screenshots": []
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-khoa-hoc.png",
+      "title": "Lọc khóa học công khai",
+      "cases": [
+        "T01"
+      ],
+      "explanation": "Khách chưa đăng nhập lọc chương trình IELTS; hiện khóa, ngày khai giảng, lịch và học phí.",
+      "url": "<APP>/app?action=courses&program=IELTS&q=",
+      "sha256": "067b656f9ff65f5b6e626e5652c6e24b7c2718a1fd8ad39096dd54255e06fc56",
+      "bytes": 38640
+    },
+    {
+      "file": "02-login-sai.png",
+      "title": "Đăng nhập không hợp lệ",
+      "cases": [
+        "T02"
+      ],
+      "explanation": "Form hiển thị thông báo; chưa có phiên người dùng hợp lệ.",
+      "url": "<APP>/app?action=login",
+      "sha256": "63fe0a9bc82a1493b0b26e62f29e84af5f978093359dfdbb9d1e950234d4b8d7",
+      "bytes": 29137
+    },
+    {
+      "file": "03-dang-ky.png",
+      "title": "Tạo tài khoản người đăng ký",
+      "cases": [
+        "T03"
+      ],
+      "explanation": "Thông tin minh họa; người đăng ký không có ô chọn role. Mật khẩu được che trên giao diện.",
+      "url": "<APP>/app?action=register",
+      "sha256": "f76ea9cfc972ce6c4712708dcf69ab6e73320cb45df869c930c79cca7a1cab28",
+      "bytes": 41510
+    },
+    {
+      "file": "04-form-ho-so.png",
+      "title": "Điền hồ sơ nhập học",
+      "cases": [
+        "T07"
+      ],
+      "explanation": "Form gồm thông tin người học, liên hệ, ngày học và tệp tùy chọn.",
+      "url": "<APP>/app?action=apply&course=16",
+      "sha256": "c49aca9ea1ee311be7a6b29e3aa70fd7c1f1dee904a7fab291777421c4b00237",
+      "bytes": 77271
+    },
+    {
+      "file": "05-ho-so-moi.png",
+      "title": "Gửi hồ sơ thành công",
+      "cases": [
+        "T07"
+      ],
+      "explanation": "Hồ sơ #4 ở Chờ kiểm tra; phí/lịch gốc và lịch sử gửi đã được lưu.",
+      "url": "<APP>/app?action=detail&id=4",
+      "sha256": "c99b32a8cf2f457e2cc43e655888f9126fc9d2f8eb3f4f59cb568afdcec9ee14",
+      "bytes": 69197
+    },
+    {
+      "file": "06-danh-sach-nhan-vien.png",
+      "title": "Danh sách hồ sơ của nhân viên",
+      "cases": [
+        "T05",
+        "T24"
+      ],
+      "explanation": "Nhân viên thấy cả hồ sơ mẫu và hồ sơ #4 vừa gửi, có bộ lọc và liên kết chi tiết.",
+      "url": "<APP>/app?action=manage",
+      "sha256": "82c6b4e80ad2276c0b02e2f196bf0944472ebe5bb0d96143e563613a1fc44d1b",
+      "bytes": 52668
+    },
+    {
+      "file": "07-can-bo-sung.png",
+      "title": "Yêu cầu bổ sung hồ sơ",
+      "cases": [
+        "T12"
+      ],
+      "explanation": "Hồ sơ #1 chuyển Cần bổ sung; nội dung yêu cầu hiển thị và được ghi vào lịch sử.",
+      "url": "<APP>/app?action=detail&id=1",
+      "sha256": "929c9112d61ff985f84c1ae8dcc8a1ecaf516731e6e701c7751b600f18f2513b",
+      "bytes": 75574
+    },
+    {
+      "file": "08-form-bo-sung.png",
+      "title": "Chủ hồ sơ bổ sung thông tin",
+      "cases": [
+        "T12"
+      ],
+      "explanation": "Học sinh sửa hồ sơ #1 theo yêu cầu; điều kiện khóa học gốc vẫn giữ.",
+      "url": "<APP>/app?action=edit&id=1",
+      "sha256": "2ea5ef5ba15b843b5fecadeaa928654e1d4afe8d996414f3b84e1026a2d5f667",
+      "bytes": 80478
+    },
+    {
+      "file": "09-duyet-ho-so-thuong.png",
+      "title": "Duyệt hồ sơ theo điều kiện gốc",
+      "cases": [
+        "T13"
+      ],
+      "explanation": "Hồ sơ #1 Đã duyệt, học phí 2.400.000 đ; lịch sử có bổ sung và xác nhận.",
+      "url": "<APP>/app?action=detail&id=1",
+      "sha256": "bfd59c0cdd83a327a5a5313d5ec93119b6b66db18a900159598b873e1b748fc1",
+      "bytes": 91919
+    },
+    {
+      "file": "10-chuyen-de-nghi.png",
+      "title": "Chuyển đề nghị đặc biệt",
+      "cases": [
+        "T15"
+      ],
+      "explanation": "Hồ sơ #2 Chờ quản trị viên; đề nghị gần nhất đang chờ xét duyệt.",
+      "url": "<APP>/app?action=detail&id=2",
+      "sha256": "bf254d311a4e683120b26497af896dfc4f1055101bca3df6877488b19caef7ea",
+      "bytes": 89973
+    },
+    {
+      "file": "11-form-admin-duyet.png",
+      "title": "Admin quyết định học phí và ngày học",
+      "cases": [
+        "T17"
+      ],
+      "explanation": "Phần form xét duyệt của hồ sơ #2, với phí 4.000.000 đ và thứ 2/6; ảnh chụp riêng vùng thao tác.",
+      "url": "<APP>/app?action=detail&id=2",
+      "sha256": "584108e22c22e53f112c372bc3eeba70eaefa3fae58c930d76bf3105f873cc94",
+      "bytes": 22387
+    },
+    {
+      "file": "12-chap-thuan-cho-xac-nhan.png",
+      "title": "Đề nghị được chấp thuận, hồ sơ chờ xác nhận",
+      "cases": [
+        "T17"
+      ],
+      "explanation": "Đã có phí/lịch được duyệt nhưng hồ sơ #2 chưa duyệt nhập học.",
+      "url": "<APP>/app?action=detail&id=2",
+      "sha256": "8b3e586e1def00c6e84dff7fdc432c51b2c360cffaea2b3f466d1f1603f66d5c",
+      "bytes": 133483
+    },
+    {
+      "file": "13-duyet-ho-so-dac-biet.png",
+      "title": "Duyệt hồ sơ sau chấp thuận đề nghị",
+      "cases": [
+        "T19"
+      ],
+      "explanation": "Hồ sơ #2 Đã duyệt với học phí áp dụng 4.000.000 đ, lịch thứ 2 và 6.",
+      "url": "<APP>/app?action=detail&id=2",
+      "sha256": "69e48d2174f673d89a12f24a7e1245e3d47ad1f797ec14972e8d5e6f958fd8ab",
+      "bytes": 110274
+    },
+    {
+      "file": "14-tu-choi-de-nghi.png",
+      "title": "Từ chối đề nghị, giữ hồ sơ chờ xác nhận",
+      "cases": [
+        "T20"
+      ],
+      "explanation": "Hồ sơ #3 vẫn Chờ xác nhận; phí 3.200.000 đ và lịch thứ 3/5/7 theo điều kiện gốc.",
+      "url": "<APP>/app?action=detail&id=3",
+      "sha256": "d5251de174b901cd64fc3844f11194767747837832e3fefc797c3495fcf342ef",
+      "bytes": 132774
+    },
+    {
+      "file": "15-huy-ho-so.png",
+      "title": "Hủy hồ sơ sau khi người học không đồng ý",
+      "cases": [
+        "T21"
+      ],
+      "explanation": "Hồ sơ #3 Đã hủy; lịch sử giữ cả đề nghị, quyết định và lý do hủy.",
+      "url": "<APP>/app?action=detail&id=3",
+      "sha256": "f4a1eb46737ec61a90ca91e0e3b3686a09cdf1a7faf5b7c663860d71fb177420",
+      "bytes": 108275
+    },
+    {
+      "file": "16-quan-ly-khoa-hoc.png",
+      "title": "Quản lý khóa học",
+      "cases": [
+        "T29"
+      ],
+      "explanation": "Admin lọc khóa IELTS; có chức năng thêm/sửa và trạng thái tuyển sinh. Ảnh này minh họa màn hình, kết quả ghi khóa nằm trong kiểm thử tự động.",
+      "url": "<APP>/app?action=coursesAdmin&q=IELTS",
+      "sha256": "65bd628ff38ae43160ff8b700a513413f06c3929f3deabff5a843d022e0179c3",
+      "bytes": 48102
+    },
+    {
+      "file": "17-quan-ly-tai-khoan.png",
+      "title": "Danh sách tài khoản theo vai trò",
+      "cases": [
+        "T32",
+        "T33"
+      ],
+      "explanation": "Admin xem tài khoản và khóa/mở khóa; tài khoản admin hiện tại không có nút tự khóa.",
+      "url": "<APP>/app?action=users",
+      "sha256": "b23c0ee5e51544c3b8b79963dc1d58e41dedf24f01ce67f3358dfa81777c942a",
+      "bytes": 66382
+    },
+    {
+      "file": "18-chan-xem-ho-so-khac.png",
+      "title": "Chặn truy cập hồ sơ của người khác",
+      "cases": [
+        "T25"
+      ],
+      "explanation": "Tài khoản minhhoa_baocao thử mở hồ sơ #1 của hocsinh và bị từ chối.",
+      "url": "<APP>/app?action=detail&id=1",
+      "sha256": "d48170592783cccf3a35206c1f84d2880777d712f04985c774aefbbd89227653",
+      "bytes": 30019
+    },
+    {
+      "file": "19-tim-kiem-rong.png",
+      "title": "Lọc hồ sơ không có kết quả",
+      "cases": [
+        "T24"
+      ],
+      "explanation": "Không có kết quả phù hợp; bảng vẫn có khung và thông báo rõ ràng.",
+      "url": "<APP>/app?action=manage&q=KhongCoKetQuaMinhHoa",
+      "sha256": "1098803284b7010956761d589e3802aa7d5402df63ff1663744f333be904fae4",
+      "bytes": 35132
+    },
+    {
+      "file": "20-form-mobile.png",
+      "title": "Form trên màn hình hẹp",
+      "cases": [
+        "T08",
+        "T37"
+      ],
+      "explanation": "Rộng 390px; form một cột, Người đi làm không phải nhập trường/lớp.",
+      "url": "<APP>/app?action=apply&course=17",
+      "sha256": "8ca45dfbdfaea630ac6f3c6861cca4a3a5dd4393d3f0e70554a13f68a922222c",
+      "bytes": 58746
+    },
+    {
+      "file": "21-tao-nhan-vien.png",
+      "title": "Admin tạo tài khoản nhân viên",
+      "cases": [
+        "T32"
+      ],
+      "explanation": "Tài khoản STAFF được tạo bởi admin; mật khẩu trên form được che.",
+      "url": "<APP>/app?action=staffForm",
+      "sha256": "d308c21e4a9aba51a671cc7d9c2227f7f160d4e14f6bf864a9933923b9f52530",
+      "bytes": 47866
+    },
+    {
+      "file": "22-khoa-phien-cu.png",
+      "title": "Tài khoản bị khóa không dùng được phiên cũ",
+      "cases": [
+        "T32"
+      ],
+      "explanation": "Nhân viên minh họa tải lại khi đã bị admin khóa: được đưa về login và nhận thông báo.",
+      "url": "<APP>/app?action=login",
+      "sha256": "f328d84d27b66ac403826a2f5786b358bbbe381e17eb14016508bc4adc3e8b3e",
+      "bytes": 27411
+    }
+  ],
+  "handoff_checks": {
+    "gitignore": {
+      "result": "PASS",
+      "details": "Build, logs, private local config and runtime uploads excluded; Eclipse metadata, driver and screenshots retained."
+    },
+    "markdown_links": {
+      "result": "PASS"
+    },
+    "extracted_source_compilation": {
+      "result": "PASS"
+    }
+  },
+  "text_hash_normalization": "Text runtime files are normalized to LF before SHA-256; binary files are hashed as-is. This matches Git .gitattributes and remains reproducible after cloning on another OS."
+}
